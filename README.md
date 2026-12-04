@@ -45,3 +45,9 @@ FlowPack 的交付核对流程、草稿结构和版本保存逻辑为本次参�
 
 - ChargeFlow Agent 是演示输入，视频中的证据摘要取自其公开仓库。对应版本采用 MIT License，版权归 ChargeFlow Agent Contributors（2026）。[源码及文档](https://github.com/ChloeXue00/chargeflow-agent/tree/43f36a37ffdcb2de3673d73ec32bddb80b99ea54) · [许可原文](https://github.com/ChloeXue00/chargeflow-agent/blob/43f36a37ffdcb2de3673d73ec32bddb80b99ea54/LICENSE)
 - MkDocs 1.6.1 的 README 和 Getting Started 文档用于本地复核。该项目使用 BSD-2-Clause 许可证，版权声明为 Copyright © 2014-present, Tom Christie。本地验证资料保留了上游许可证。[文档来源](https://github.com/mkdocs/mkdocs/tree/bb7e8b62185b11d9f59bb7f50b13c15134f62f8a) · [许可原文](https://github.com/mkdocs/mkdocs/blob/bb7e8b62185b11d9f59bb7f50b13c15134f62f8a/LICENSE)
+
+## FlowPack 许可与作品页
+
+FlowPack 原创 Skill 以 MIT License 发布，Copyright (c) 2026 ChloeXue00。第三方资料按各自标注的许可证使用。
+
+[魔搭作品页](https://modelscope.cn/skills/xuefx123/flowpack) · [GitHub 来源与许可](https://github.com/ChloeXue00/flowpack)
